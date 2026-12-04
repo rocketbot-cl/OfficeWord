@@ -219,3 +219,10 @@ Este comando permite adicionar uma imagem a uma tabela. É necessário que a tab
 |Numero de linha|Número de linha onde a imagem será adicionada|3 |
 |Numero de coluna|Número de coluna onde a imagem será adicionada|4 |
 |Imagem|Selecione o caminho para a imagem que deseja adicionar a tabela especificada|imagem.jpg|
+
+### Obter informações das tabelas
+  
+Este comando permite obter informações sobre as tabelas do documento.
+|Parâmetros|Descrição|exemplo|
+| --- | --- | --- |
+|Nome Varíavel|Nome da variável onde o resultado será armazenado|Variável|

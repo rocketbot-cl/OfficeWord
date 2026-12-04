@@ -719,6 +719,32 @@ try:
             print("\x1B[31;40mError\x1B[0m")
             PrintException()
             raise e
+        
+    if module == "getTablesInfo":
+        variable = GetParams("variable")
+   
+        try:
+            if not variable:
+                raise ValueError("The 'variable' parameter is mandatory")
+            
+
+            doc = officeWord_session[session]
+            tables_info = []
+
+            for idx, table in enumerate(doc.tables, start=1):
+                num_rows = len(table.rows)
+                num_cols = len(table.columns)
+                tables_info.append({
+                    "tableNumber": idx,
+                    "rows": num_rows,
+                    "cols": num_cols
+                })
+
+            SetVar(variable, tables_info)
+        except Exception as e:
+            print("\x1B[31;40mError\x1B[0m")
+            PrintException()
+            raise e
 except Exception as e:
     print(traceback.print_exc())
     PrintException()

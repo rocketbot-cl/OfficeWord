@@ -79,7 +79,10 @@ Extract text from file.
 Add table in a Word document.
 
 21. Add pic to table  
-This command allows you to add an image to a table. It is necessary that the table already exists in the document.  
+This command allows you to add an image to a table. It is necessary that the table already exists in the document.
+
+22. Get information from tables  
+This command allows you to get information about the tables in the document.  
 
 
 
