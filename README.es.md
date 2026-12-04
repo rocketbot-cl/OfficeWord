@@ -79,7 +79,10 @@ Guarda el documento Word abierto
 Agregar tabla en un documento Word.
 
 21. Agregar imagen a tabla  
-Este comando permite agregar una imagen a una tabla. Es necesario que la tabla ya exista en el documento.  
+Este comando permite agregar una imagen a una tabla. Es necesario que la tabla ya exista en el documento.
+
+22. Obtener información de tablas  
+Este comando permite obtener información sobre las tablas del documento.  
 
 
 
