@@ -219,3 +219,10 @@ This command allows you to add an image to a table. It is necessary that the tab
 |Number of row|Number of row where the image will be added|3 |
 |Number of column|Number of column where the image will be added|4 |
 |Image|Select the path to the image you want to add to the specified table|pic.jpg|
+
+### Get information from tables
+  
+This command allows you to get information about the tables in the document.
+|Parameters|Description|example|
+| --- | --- | --- |
+|Variable name|Name of the variable where the result will be stored|Variable|
