@@ -720,7 +720,7 @@ try:
             PrintException()
             raise e
         
-    if module == "getTablesInfo":
+    if module == "CountTablesFromDocument":
         variable = GetParams("variable")
    
         try:
