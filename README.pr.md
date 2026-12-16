@@ -81,8 +81,8 @@ Adicionar tabela em um documento do Word.
 21. Adicionar imagem tabela  
 Este comando permite adicionar uma imagem a uma tabela. É necessário que a tabela já exista no documento.
 
-22. Obter informações das tabelas  
-Este comando permite obter informações sobre as tabelas do documento.  
+22. Contar tabelas do documento  
+Este comando permite contar as tabelas do documento.  
 
 
 
